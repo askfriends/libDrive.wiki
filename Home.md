@@ -26,8 +26,9 @@
 </p>
 
 <p align="center">
-  <a href="https://telegram.im/libdrive_support" target="_blank"><img src="//telegram.im/widget-logo/?v=2&bg=29a0da&color=ffffff&round=on&login=libdrive_support&t=&b=&width=100&height=100&fontsize=35&r=50" alt="libdrive_support">
-</a>
+  <a href="https://t.me/libdrive_support">
+    <img src="https://cdn0.iconfinder.com/data/icons/social-network-24/512/Telegram-64.png" />
+  </a>
 </p>
 
 # What is this repo?
