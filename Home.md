@@ -4,7 +4,6 @@
   </h3>
 </a>
 
-
 <p align="center">
   <a href="https://github.com/libDrive/libDrive/releases">
     <img src="https://img.shields.io/github/downloads/libDrive/libDrive/total?color=%234197fe&style=for-the-badge" />
@@ -24,6 +23,11 @@
   <a href="https://heroku.com/deploy?template=https://github.com/libDrive/heroku">
     <img src="https://www.herokucdn.com/deploy/button.svg" />
   </a>
+</p>
+
+<p align="center">
+  <a href="https://telegram.im/libdrive_support" target="_blank"><img src="//telegram.im/widget-logo/?v=2&bg=29a0da&color=ffffff&round=on&login=libdrive_support&t=&b=&width=100&height=100&fontsize=35&r=50" alt="libdrive_support">
+</a>
 </p>
 
 # What is this repo?
