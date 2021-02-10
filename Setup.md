@@ -1,6 +1,6 @@
-## Local setup
+# Local setup
 
-### Prerequisites
+## Prerequisites
 
 - A [Google Developers Console](https://console.developers.google.com) API client credentials
   - To make one go to [this link](https://developers.google.com/drive/api/v3/quickstart/python)
@@ -13,7 +13,7 @@
 - A [TMDB API](https://www.themoviedb.org/settings/api) key
 - [Python 3](https://www.python.org)
 
-### Setup
+## Setup
 
 Now that you have all the [prerequisites](#prerequisites) you need to generate a libDrive config.
 
@@ -28,9 +28,9 @@ Now your server is ready, to start it run `python main.py`
 
 Note: This is not a production build and will only work locally. To create a production build consider using a WSGI such as [Gunicorn](https://gunicorn.org/) (if you're on Windows Gunicorn will not work) and port forwarding
 
-## Heroku setup
+# Heroku setup
 
-### Prerequisites
+## Prerequisites
 
 - A [Google Developers Console](https://console.developers.google.com) API client credentials
   - To make one go to [this link](https://developers.google.com/drive/api/v3/quickstart/python)
@@ -42,7 +42,7 @@ Note: This is not a production build and will only work locally. To create a pro
   - Keep note of the `client_id` and `client_secret`
 - A [TMDB API](https://www.themoviedb.org/settings/api) key
 
-### Setup
+## Setup
 
 Now that you have all the [prerequisites](#prerequisites) you need to generate a libDrive config.
 
