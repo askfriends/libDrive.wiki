@@ -21,7 +21,7 @@ To generate the config, go to <https://libdrive-config.netlify.app> and go throu
 
 After generating the conifg you have 2 options:
 
-1. Save the config into a file named `config.env` in the directory of the libDrive local server
+1. Save the config into a file named `config.json` in the directory of the libDrive local server
 2. Create an environment variable named `LIBDRIVE_CONFIG` and set the variable as the config (make sure to use the `One Liner` setting for this option)
 
 Now your server is ready, to start it run `python main.py`
