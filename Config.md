@@ -4,6 +4,48 @@ Generating the config is made simple with <https://libdrive-config.netlify.app>
 
 A more in depth tutorial can be found in the [setup wiki](https://github.com/libDrive/libDrive/wiki/Setup#prerequisites)
 
+# Config example
+
+```
+{
+    "access_token": "xxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "account_list": [
+        {
+            "username": "USER_1",
+            "password": "PASS_1",
+            "pic": "https://i.ibb.co/3WNmpb0/Logo.png",
+            "auth": "z1w5o1na3v843um9ktr2km9et0shx1ebgh4dmfgorth6ivao71"
+        },        {
+            "username": "USER_2",
+            "password": "PASS_2",
+            "pic": "https://i.ibb.co/3WNmpb0/Logo.png",
+            "auth": "q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx"
+        },
+    ],
+    "category_list": [
+        {
+            "type": "Movies",
+            "name": "Films",
+            "id": "xxxxxxxxxxxxxxxxxxxxx",
+            "driveId": "xxxxxxxxxxx"
+        },
+        {
+            "type": "TV Shows",
+            "name": "TV Series",
+            "id": "root",
+            "driveId": "root"
+        },
+    ],
+    "client_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "client_secret": "xxxxxxxxxxxxxxxx",
+    "cloudflare": "https://example.example.workers.dev",
+    "refresh_token": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "secret_key": "example",
+    "tmdb_api_key": "xxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "token_expiry": "2021-02-12 08:14:15.250655"
+}
+```
+
 # Variables glossary
 
 - `access_token`: A secret authorization code given by Google, it expires in 1 hour (libDrive automatically generates a new one)
@@ -27,6 +69,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 ```
 - `client_id`: secret token given by Google after creating a Google Developers console project credential
 - `client_secret`: secret token given by Google after creating a Google Developers console project credential
+- `cloudflare`: A cloudflare worker URL used to mirror streams into cloudflare's lightning fast proxy #optional
 - `refresh_token`: secret authorization code given by Google, it never expires and is used to create a new `access_token`
 - `secret_key`: any string, it is used as a password to access the admin panel on libDrive
 - `tmdb_api_key`: secret token given by TMDB after creating a TMDB API account
