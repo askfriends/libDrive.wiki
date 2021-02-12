@@ -12,6 +12,14 @@
   - Keep note of the `client_id` and `client_secret`
 - A [TMDB API](https://www.themoviedb.org/settings/api) key
 - [Python 3](https://www.python.org)
+- OPTIONAL: Cloudflare worker:
+  - A Cloudflare worker is used to mirror streams into Cloudflare's lightning fast proxy, this in most cases will boost the streaming speed for server's with slow internet
+  - To make one, go to <https://workers.cloudflare.com> and create an account
+  - Then, on the Cloudflare dashboard <https://dash.cloudflare.com>, click the `Create a Worker` button
+  - In the script box, put the code found on <https://github.com/libDrive/cloudflare/blob/main/index.js>
+  - At the top of the code, edit the `const config` and put in your own values
+  - Name the worker's URL whatever you want and remember it for later
+  - Click the `Save and Deploy` button
 
 ## Setup
 
@@ -41,6 +49,14 @@ Note: This is not a production build and will only work locally. To create a pro
   - Then under the `Authorized redirect URIs` field, put the following URL: `https://libdrive-config.netlify.app`
   - Keep note of the `client_id` and `client_secret`
 - A [TMDB API](https://www.themoviedb.org/settings/api) key
+- OPTIONAL: Cloudflare worker:
+  - A Cloudflare worker is used to mirror streams into Cloudflare's lightning fast proxy, when using Heroku, this will boost the streaming speed 30 fold
+  - To make one, go to <https://workers.cloudflare.com> and create an account
+  - Then, on the Cloudflare dashboard <https://dash.cloudflare.com>, click the `Create a Worker` button
+  - In the script box, put the code found on <https://github.com/libDrive/cloudflare/blob/main/index.js>
+  - At the top of the code, edit the `const config` and put in your own values
+  - Name the worker's URL whatever you want and remember it for later
+  - Click the `Save and Deploy` button
 
 ## Setup
 
