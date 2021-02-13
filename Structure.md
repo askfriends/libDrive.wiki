@@ -13,7 +13,7 @@ Other naming will probably not be recognized, but will still be accessible by li
 
 ## Folder structure
 
-All the movies must be in the root directory, so files in subfolders will not be recognized
+The movie files can be anywhere in the root directory, they can be in subfolders, or sub-subfolders. There is no wrong structure for movie files, but certain structures will make scanning faster (the less subfolders the better)
 
 Correct ✔
 
@@ -25,17 +25,19 @@ Correct ✔
   - MOVIE_4.mp4
 ```
 
-Incorrect ❌
+Correct ✔ (but not recommended for faster scanning)
 
 ```
 - ROOT_DIRECTORY
+  - MOVIE_1.mp4
   - SUB_FOLDER_1
-    - MOVIE_1.mp4
     - MOVIE_2.mp4
   - SUB_FOLDER_2
-    - MOVIE_3.mp4
-    - MOVIE_4.mp4
+    - SUB_SUB_FOLDER_1
+      - MOVIE_3.mp4
+      - MOVIE_4.mp4
 ```
+
 
 # TV shows structure
 
