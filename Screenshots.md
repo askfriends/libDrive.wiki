@@ -54,4 +54,4 @@
 
 ### Dracula Theme
 
-![dracula theme](https://user-images.githubusercontent.com/54410649/107850992-e8943280-6e1f-11eb-97fc-bea85169803c.png)
+![dracula theme](https://user-images.githubusercontent.com/54410649/107850997-ed58e680-6e1f-11eb-88ad-8fa168a9c9dd.png)
