@@ -4,7 +4,7 @@
 
 `/browse`
 
-![home page](https://user-images.githubusercontent.com/54410649/107859394-9a4c5700-6e52-11eb-9752-c866c1cd8cc7.png)
+![home page](https://user-images.githubusercontent.com/54410649/107859395-9ae4ed80-6e52-11eb-93b0-7031e38ee9b1.png)
 
 ### Category page
 
