@@ -4,19 +4,19 @@
 
 `/browse`
 
-![home page](https://user-images.githubusercontent.com/54410649/107846364-95f54f00-6dfc-11eb-91ef-27a1321c8e34.png)
+![home page](https://user-images.githubusercontent.com/54410649/107850993-eaf68c80-6e1f-11eb-8133-c0b6528f97f1.png)
 
 ### Category page
 
 `/browse/<category>`
 
-![category page](https://user-images.githubusercontent.com/54410649/107846358-92fa5e80-6dfc-11eb-93a3-7de8c7bcba82.png)
+![category page](https://user-images.githubusercontent.com/54410649/107850995-ec27b980-6e1f-11eb-851e-872d2d690694.png)
 
 ### Movie page
 
 `/view/<id>`
 
-![movie page](https://user-images.githubusercontent.com/54410649/107846359-9392f500-6dfc-11eb-926c-981e9ab5880f.png)
+![movie page](https://user-images.githubusercontent.com/54410649/107850996-ecc05000-6e1f-11eb-846a-c1c2a6ee7f72.png)
 
 ### TV page
 
@@ -46,8 +46,12 @@
 
 ### Light theme
 
-![light theme](https://user-images.githubusercontent.com/54410649/107846355-91309b00-6dfc-11eb-8399-085b8027f631.png)
+![light theme](https://user-images.githubusercontent.com/54410649/107850995-ec27b980-6e1f-11eb-851e-872d2d690694.png)
 
 ### Dark theme
 
-![dark theme](https://user-images.githubusercontent.com/54410649/107846364-95f54f00-6dfc-11eb-91ef-27a1321c8e34.png)
+![dark theme](https://user-images.githubusercontent.com/54410649/107850993-eaf68c80-6e1f-11eb-8133-c0b6528f97f1.png)
+
+### Dracula Theme
+
+![dracula theme](https://user-images.githubusercontent.com/54410649/107850992-e8943280-6e1f-11eb-97fc-bea85169803c.png)
