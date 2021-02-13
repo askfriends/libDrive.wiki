@@ -22,6 +22,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
             "auth": "q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx"
         },
     ],
+    "build_interval": 120
     "category_list": [
         {
             "type": "Movies",
@@ -48,8 +49,8 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 
 # Variables glossary
 
-- `access_token`: A secret authorization code given by Google, it expires in 1 hour (libDrive automatically generates a new one)
-- `account_list`: A list of accounts formatted in JSON following this format:
+- `access_token`: a secret authorization code given by Google, it expires in 1 hour (libDrive automatically generates a new one)
+- `account_list`: a list of accounts formatted in JSON following this format:
 ```
 [{"username": "USERNAME_1", "password": "PASSWORD_1", "pic": "PIC_URL_1", "auth": "xxxxxxxxxxxxxxxxxxxxxxxxxx"}, {"username": "USERNAME_2", "password": "PASSWORD_2", "pic": "PIC_URL_2", "auth": "xxxxxxxxxxxxxxxxxxxxxxxxxx"}]
 
@@ -58,7 +59,8 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 # pic: any image URL
 # auth: randomly generated 50 characters [a-z][0-9]
 ```
-- `category_list`: A list of Google Drive folders to be used by libDrive formatted in JSON following this format:
+- `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes)
+- `category_list`: a list of Google Drive folders to be used by libDrive formatted in JSON following this format:
 ```
 [{"type": "Movies", "name": "NAME_1", "id": "FOLDER_ID_1", "driveId": "DRIVE_ID_1"}, {"type": "TV Shows", "name": "NAME_2", "id": "FOLDER_ID_2", "driveId": "DRIVE_ID_2"}]
 
@@ -69,7 +71,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 ```
 - `client_id`: secret token given by Google after creating a Google Developers console project credential
 - `client_secret`: secret token given by Google after creating a Google Developers console project credential
-- `cloudflare`: A cloudflare worker URL used to mirror streams into cloudflare's lightning fast proxy #optional
+- `cloudflare`: a cloudflare worker URL used to mirror streams into cloudflare's lightning fast proxy #optional
 - `refresh_token`: secret authorization code given by Google, it never expires and is used to create a new `access_token`
 - `secret_key`: any string, it is used as a password to access the admin panel on libDrive
 - `tmdb_api_key`: secret token given by TMDB after creating a TMDB API account
