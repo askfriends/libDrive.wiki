@@ -4,7 +4,7 @@
 
 `/browse`
 
-![home page](https://user-images.githubusercontent.com/54410649/107850993-eaf68c80-6e1f-11eb-8133-c0b6528f97f1.png)
+![home page](https://user-images.githubusercontent.com/54410649/107850995-ec27b980-6e1f-11eb-851e-872d2d690694.png)
 
 ### Category page
 
@@ -46,11 +46,11 @@
 
 ### Light theme
 
-![light theme](https://user-images.githubusercontent.com/54410649/107850995-ec27b980-6e1f-11eb-851e-872d2d690694.png)
+![light theme](https://user-images.githubusercontent.com/54410649/107850993-eaf68c80-6e1f-11eb-8133-c0b6528f97f1.png)
 
 ### Dark theme
 
-![dark theme](https://user-images.githubusercontent.com/54410649/107850993-eaf68c80-6e1f-11eb-8133-c0b6528f97f1.png)
+![dark theme](https://user-images.githubusercontent.com/54410649/107850995-ec27b980-6e1f-11eb-851e-872d2d690694.png)
 
 ### Dracula Theme
 
