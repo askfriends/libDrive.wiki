@@ -12,11 +12,16 @@
 
 ![category page](https://user-images.githubusercontent.com/54410649/107850995-ec27b980-6e1f-11eb-851e-872d2d690694.png)
 
+### Search page
+
+`/search/<query>`
+
+
 ### Movie page
 
 `/view/<id>`
 
-![movie page](https://user-images.githubusercontent.com/54410649/107850996-ecc05000-6e1f-11eb-846a-c1c2a6ee7f72.png)
+![movie page](https://user-images.githubusercontent.com/54410649/107859388-97516680-6e52-11eb-98db-f41459814401.png)
 
 ### TV page
 
