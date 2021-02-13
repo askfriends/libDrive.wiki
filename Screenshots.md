@@ -1,9 +1,53 @@
 # Screenshots
 
-![home](https://user-images.githubusercontent.com/54410649/103462825-589f9b00-4d41-11eb-8f55-0b949540f2af.png)
-![video](https://user-images.githubusercontent.com/54410649/103462834-6d7c2e80-4d41-11eb-8cb6-c8a2e993271c.png)
-![video info](https://user-images.githubusercontent.com/54410649/103452582-6c6be280-4cea-11eb-99ac-79d95c1ab4cc.png)
-![tv](https://user-images.githubusercontent.com/54410649/103452593-81e10c80-4cea-11eb-9887-f4501d9456ff.png)
-![tv season](https://user-images.githubusercontent.com/54410649/103452626-b228ab00-4cea-11eb-8769-f14134de5c1f.png)
-![settings](https://user-images.githubusercontent.com/54410649/103509777-56425b80-4e7d-11eb-8433-82cbafef7d03.png)
-![footer](https://user-images.githubusercontent.com/54410649/103462848-93093800-4d41-11eb-8e7c-6481f8ecf073.png)
+### Home page
+
+`/browse`
+
+![home page](https://user-images.githubusercontent.com/54410649/107846364-95f54f00-6dfc-11eb-91ef-27a1321c8e34.png)
+
+### Category page
+
+`/browse/<category>`
+
+![category page](https://user-images.githubusercontent.com/54410649/107846358-92fa5e80-6dfc-11eb-93a3-7de8c7bcba82.png)
+
+### Movie page
+
+`/view/<id>`
+
+![movie page](https://user-images.githubusercontent.com/54410649/107846359-9392f500-6dfc-11eb-926c-981e9ab5880f.png)
+
+### TV page
+
+`/view/<id>`
+
+![tv page](https://user-images.githubusercontent.com/54410649/107846414-f5535f00-6dfc-11eb-95b2-1e265e86f96c.png)
+
+### TV season page
+
+`/view/<id>`
+
+![tv season page](https://user-images.githubusercontent.com/54410649/107846363-955cb880-6dfc-11eb-8ebb-f4df0b296daa.png)
+
+### Settings page 
+
+`/settings`
+
+![settings page](https://user-images.githubusercontent.com/54410649/107846360-942b8b80-6dfc-11eb-8f95-98144d64f839.png)
+
+### Login page
+
+`/login`
+
+![login page](https://user-images.githubusercontent.com/54410649/107846361-94c42200-6dfc-11eb-90ce-2fc2dd8fd62d.png)
+
+# Themes
+
+### Light theme
+
+![light theme](https://user-images.githubusercontent.com/54410649/107846355-91309b00-6dfc-11eb-8399-085b8027f631.png)
+
+### Dark theme
+
+![dark theme](https://user-images.githubusercontent.com/54410649/107846364-95f54f00-6dfc-11eb-91ef-27a1321c8e34.png)
