@@ -7,7 +7,7 @@ libDrive can recognize the following naming types:
 - Iron.Man.2008.1080p.WEBRip.DDP5.1.Atmos.x264.mkv
 - (2008) Iron Man.mkv
 - Iron Man (2008).mkv
-- Iron Man.mkv
+- Iron Man.mkv _(not recommended)_
 
 Other naming will probably not be recognized, but will still be accessible by libDrive without any metadata (no posters, movie info etc.)
 
@@ -48,7 +48,7 @@ libDrive can recognize the following naming types:
 - The.Mandalorian.2019
 - (2019) The Mandalorian
 - The Mandalorian (2019)
-- The Mandalorian
+- The Mandalorian _(not recommended)_
 
 Other naming will probably not be recognized, but will still be accessible by libDrive without any metadata (no posters, show info etc.)
 
