@@ -8,7 +8,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 
 ```
 {
-    "access_token": "xxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "access_token": "ya29.8m7D5u06BYsztiPNGlj-m3hsVdjNLUMdA42qplhmABgdrMGB3tb1cviLSJ_iwQQ64Fn2DuIh5S7LCShHJuNpHvzhtR6Z8Bxy2YV-LsnQPavesoQ98Qk0ixAT3eZNHIgku4AuReikwHsMxRxXiP9qWJBAo2QRZfx4",
     "account_list": [
         {
             "username": "USER_1",
@@ -27,8 +27,8 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
         {
             "type": "Movies",
             "name": "Films",
-            "id": "xxxxxxxxxxxxxxxxxxxxx",
-            "driveId": "xxxxxxxxxxx"
+            "id": "RmbpYBrl2GV3pXB8o_ZmxiTCk6jH8uMXci",
+            "driveId": "US4qzv3jJ3JElomirrR"
         },
         {
             "type": "TV Shows",
@@ -37,13 +37,13 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
             "driveId": "root"
         },
     ],
-    "client_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-    "client_secret": "xxxxxxxxxxxxxxxx",
-    "cloudflare": "https://example.example.workers.dev",
-    "refresh_token": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "client_id": "123456789012-gyj2sm7lwz28wthzlt8kuttlsntyajlh.apps.googleusercontent.com",
+    "client_secret": "pDmb6Gsg2qPV-w5vpHxJBeKI",
+    "cloudflare": "https://main.example.workers.dev",
+    "refresh_token": "1//vNlw3nF8DzRyIn7lVKbF1qucZ-wtUH38iLJEcwepW7iwPOZ138fPFg8nBqnFOTc4Ho-fmXIpKxtRMIlxvFsHR2oEgkN7LdclUYThF",
     "secret_key": "example",
-    "tmdb_api_key": "xxxxxxxxxxxxxxxxxxxxxxxxxx",
-    "token_expiry": "2021-02-12 08:14:15.250655"
+    "tmdb_api_key": "mifx9yzruupc4749ib6muady24dj0621",
+    "token_expiry": "2021-01-01 00:00:00.000000"
 }
 ```
 
@@ -52,7 +52,20 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 - `access_token`: a secret authorization code given by Google, it expires in 1 hour (libDrive automatically generates a new one)
 - `account_list`: a list of accounts formatted in JSON following this format:
 ```
-[{"username": "USERNAME_1", "password": "PASSWORD_1", "pic": "PIC_URL_1", "auth": "xxxxxxxxxxxxxxxxxxxxxxxxxx"}, {"username": "USERNAME_2", "password": "PASSWORD_2", "pic": "PIC_URL_2", "auth": "xxxxxxxxxxxxxxxxxxxxxxxxxx"}]
+[
+    {
+        "username":"USERNAME_1",
+        "password":"PASSWORD_1",
+        "pic":"PIC_URL_1",
+        "auth":"xxxxxxxxxxxxxxxxxxxxxxxxxx"
+    },
+    {
+        "username":"USERNAME_2",
+        "password":"PASSWORD_2",
+        "pic":"PIC_URL_2",
+        "auth":"xxxxxxxxxxxxxxxxxxxxxxxxxx"
+    }
+]
 
 # username: any string
 # password: any string
@@ -62,7 +75,20 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 - `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes)
 - `category_list`: a list of Google Drive folders to be used by libDrive formatted in JSON following this format:
 ```
-[{"type": "Movies", "name": "NAME_1", "id": "FOLDER_ID_1", "driveId": "DRIVE_ID_1"}, {"type": "TV Shows", "name": "NAME_2", "id": "FOLDER_ID_2", "driveId": "DRIVE_ID_2"}]
+[
+    {
+        "type":"Movies",
+        "name":"NAME_1",
+        "id":"FOLDER_ID_1",
+        "driveId":"DRIVE_ID_1"
+    },
+    {
+        "type":"TV Shows",
+        "name":"NAME_2",
+        "id":"FOLDER_ID_2",
+        "driveId":"DRIVE_ID_2"
+    }
+]
 
 # type: any of these 3 options: Movies, TV Shows, Other
 # name: any string
