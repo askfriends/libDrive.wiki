@@ -2,6 +2,7 @@
 
 ## Prerequisites
 
+- Download the latest libDrive server release from [here](https://github.com/libDrive/libDrive/releases/latest)
 - A [Google Developers Console](https://console.developers.google.com) API client credentials
   - To make one go to [this link](https://developers.google.com/drive/api/v3/quickstart/python)
   - Then click the `Enable the Drive API` button
@@ -32,7 +33,7 @@ After generating the conifg you have 2 options:
 1. Save the config into a file named `config.json` in the directory of the libDrive local server
 2. Create an environment variable named `LIBDRIVE_CONFIG` and set the variable as the config (make sure to use the `One Liner` setting for this option)
 
-Now your server is ready, to start it run `python main.py`
+Now your server is ready, to start it run `python main.py` from the directory of the libDrive server
 
 Note: This is not a production build and will only work locally. To create a production build consider using a WSGI such as [Gunicorn](https://gunicorn.org/) (if you're on Windows Gunicorn will not work) and port forwarding
 
