@@ -19,7 +19,8 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
             "username": "USER_2",
             "password": "PASS_2",
             "pic": "https://i.ibb.co/3WNmpb0/Logo.png",
-            "auth": "q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx"
+            "auth": "q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx",
+            "whitelist": ["root"]
         },
     ],
     "build_interval": 120
@@ -55,16 +56,17 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 ```
 [
     {
-        "username":"USERNAME_1",
-        "password":"PASSWORD_1",
-        "pic":"PIC_URL_1",
-        "auth":"xxxxxxxxxxxxxxxxxxxxxxxxxx"
+        "username": "USERNAME_1",
+        "password": "PASSWORD_1",
+        "pic": "PIC_URL_1",
+        "auth": "xxxxxxxxxxxxxxxxxxxxxxxxxx"
     },
     {
-        "username":"USERNAME_2",
-        "password":"PASSWORD_2",
-        "pic":"PIC_URL_2",
-        "auth":"xxxxxxxxxxxxxxxxxxxxxxxxxx"
+        "username": "USERNAME_2",
+        "password": "PASSWORD_2",
+        "pic": "PIC_URL_2",
+        "auth": "xxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "whitelist": ["root"]
     }
 ]
 
@@ -72,6 +74,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 # password: any string
 # pic: any image URL
 # auth: randomly generated 50 characters [a-z][0-9]
+# whitelist: OPTIONAL a list of folder IDs that a user can access. An empty list means the user cannot access anything
 ```
 - `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes)
 - `category_list`: a list of Google Drive folders to be used by libDrive formatted in JSON following this format:
