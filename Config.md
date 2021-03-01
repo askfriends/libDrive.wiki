@@ -43,7 +43,8 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
     "refresh_token": "1//vNlw3nF8DzRyIn7lVKbF1qucZ-wtUH38iLJEcwepW7iwPOZ138fPFg8nBqnFOTc4Ho-fmXIpKxtRMIlxvFsHR2oEgkN7LdclUYThF",
     "secret_key": "example",
     "tmdb_api_key": "mifx9yzruupc4749ib6muady24dj0621",
-    "token_expiry": "2021-01-01 00:00:00.000000"
+    "token_expiry": "2021-01-01 00:00:00.000000",
+    "transcoded": false
 }
 ```
 
@@ -101,3 +102,4 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 - `refresh_token`: secret authorization code given by Google, it never expires and is used to create a new `access_token`
 - `secret_key`: any string, it is used as a password to access the admin panel on libDrive
 - `tmdb_api_key`: secret token given by TMDB after creating a TMDB API account
+- `transcoded`: enable or disable pre-transcoded Google Drive videos. With this enabled, video quality will be worse, but it will ensure ability to play almost all types of videos. Accepts boolean values `true` or `false`
