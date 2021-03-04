@@ -35,7 +35,8 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
             "type": "TV Shows",
             "name": "TV Series",
             "id": "root",
-            "driveId": "root"
+            "driveId": "root",
+            "whitelist": ["q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx"]
         },
     ],
     "client_id": "123456789012-gyj2sm7lwz28wthzlt8kuttlsntyajlh.apps.googleusercontent.com",
@@ -59,13 +60,13 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
         "username": "USERNAME_1",
         "password": "PASSWORD_1",
         "pic": "PIC_URL_1",
-        "auth": "xxxxxxxxxxxxxxxxxxxxxxxxxx"
+        "auth": "AUTH_CODE_1"
     },
     {
         "username": "USERNAME_2",
         "password": "PASSWORD_2",
         "pic": "PIC_URL_2",
-        "auth": "xxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "auth": "AUTH_CODE_2",
         "whitelist": ["root"]
     }
 ]
@@ -74,7 +75,9 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 # password: any string
 # pic: any image URL
 # auth: randomly generated 50 characters [a-z][0-9]
-# whitelist: OPTIONAL a list of folder IDs that a user can access. An empty list means the user cannot access anything
+# whitelist: an optional field which includes a list of folder IDs that a user can access. An empty list means the user cannot access anything
+
+! IMPORTANT: if the account_list is left empty like this '[]' that means there is no authentication, so anyone who opens libDrive can access it
 ```
 - `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes)
 - `category_list`: a list of Google Drive folders to be used by libDrive formatted in JSON following this format:
@@ -90,7 +93,8 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
         "type":"TV Shows",
         "name":"NAME_2",
         "id":"FOLDER_ID_2",
-        "driveId":"DRIVE_ID_2"
+        "driveId":"DRIVE_ID_2",
+        "whitelist": ["USER_1_AUTH_CODE", "USER_2_AUTH_CODE"]
     }
 ]
 
@@ -98,6 +102,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 # name: any string
 # id: the target Google Drive folder ID (you can also use the team drive ID, or 'root')
 # driveId: the target team drive ID (use 'root' if targeting a personal drive)
+# whitelist: an optional field which includes a list of user auth IDs, the users in the list are the only people able to access the category. An empty list means no one can access the category
 ```
 - `client_id`: secret token given by Google after creating a Google Developers console project credential
 - `client_secret`: secret token given by Google after creating a Google Developers console project credential
