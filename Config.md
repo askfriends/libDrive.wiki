@@ -23,6 +23,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
             "whitelist": ["root"]
         },
     ],
+    "auth": true,
     "build_interval": 120
     "category_list": [
         {
@@ -44,6 +45,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
     "cloudflare": "https://main.example.workers.dev",
     "refresh_token": "1//vNlw3nF8DzRyIn7lVKbF1qucZ-wtUH38iLJEcwepW7iwPOZ138fPFg8nBqnFOTc4Ho-fmXIpKxtRMIlxvFsHR2oEgkN7LdclUYThF",
     "secret_key": "example",
+    "signup": false,
     "tmdb_api_key": "mifx9yzruupc4749ib6muady24dj0621",
     "token_expiry": "2021-01-01 00:00:00.000000",
     "transcoded": false
