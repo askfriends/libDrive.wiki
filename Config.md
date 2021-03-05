@@ -79,6 +79,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 
 ! IMPORTANT: if the account_list is left empty like this '[]' that means there is no authentication, so anyone who opens libDrive can access it
 ```
+- `auth`: a Boolean value of `true` or `false` which disables or enables need for logging in
 - `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes)
 - `category_list`: a list of Google Drive folders to be used by libDrive formatted in JSON following this format:
 ```
@@ -109,5 +110,6 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 - `cloudflare`: a cloudflare worker URL used to mirror streams into cloudflare's lightning fast proxy #optional
 - `refresh_token`: secret authorization code given by Google, it never expires and is used to create a new `access_token`
 - `secret_key`: any string, it is used as a password to access the admin panel on libDrive
+- `signup`: a Boolean value of `true` or `false` which disables or enables user sign up
 - `tmdb_api_key`: secret token given by TMDB after creating a TMDB API account
 - `transcoded`: enable or disable pre-transcoded Google Drive videos. With this enabled, video quality will be worse, but it will ensure ability to play almost all types of videos. Accepts boolean values `true` or `false`
