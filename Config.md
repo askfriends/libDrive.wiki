@@ -29,14 +29,12 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
         {
             "type": "Movies",
             "name": "Films",
-            "id": "RmbpYBrl2GV3pXB8o_ZmxiTCk6jH8uMXci",
-            "driveId": "US4qzv3jJ3JElomirrR"
+            "id": "RmbpYBrl2GV3pXB8o_ZmxiTCk6jH8uMXci"
         },
         {
             "type": "TV Shows",
             "name": "TV Series",
             "id": "root",
-            "driveId": "root",
             "whitelist": ["q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx"]
         },
     ],
@@ -89,14 +87,12 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
     {
         "type":"Movies",
         "name":"NAME_1",
-        "id":"FOLDER_ID_1",
-        "driveId":"DRIVE_ID_1"
+        "id":"FOLDER_ID_1"
     },
     {
         "type":"TV Shows",
         "name":"NAME_2",
         "id":"FOLDER_ID_2",
-        "driveId":"DRIVE_ID_2",
         "whitelist": ["USER_1_AUTH_CODE", "USER_2_AUTH_CODE"]
     }
 ]
@@ -104,7 +100,6 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 # type: any of these 3 options: Movies, TV Shows, Other
 # name: any string
 # id: the target Google Drive folder ID (you can also use the team drive ID, or 'root')
-# driveId: the target team drive ID (use 'root' if targeting a personal drive)
 # whitelist: an optional field which includes a list of user auth IDs, the users in the list are the only people able to access the category. An empty list means no one can access the category
 ```
 - `client_id`: secret token given by Google after creating a Google Developers console project credential
