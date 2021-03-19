@@ -24,7 +24,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
         },
     ],
     "auth": true,
-    "build_interval": 120
+    "build_interval": 120,
     "category_list": [
         {
             "type": "Movies",
