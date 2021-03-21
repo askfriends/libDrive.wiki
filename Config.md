@@ -76,8 +76,6 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 # pic: any image URL
 # auth: randomly generated 50 characters [a-z][0-9]
 # whitelist: an optional field which includes a list of folder IDs that a user can access. An empty list means the user cannot access anything
-
-! IMPORTANT: if the account_list is left empty like this '[]' that means there is no authentication, so anyone who opens libDrive can access it
 ```
 - `auth`: a Boolean value of `true` or `false` which disables or enables need for logging in
 - `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes)
