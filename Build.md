@@ -1,6 +1,24 @@
-# Building server
+You can either create a build locally, or create a build using GitHub actions.
 
-## Prerequisites
+## Building with GitHub actions
+
+### Prerequisites
+
+- A GitHub account
+- A forked [libDrive/libDrive](https://github.com/libDrive/libDrive/fork) repository
+- A GitHub personal [access token](https://github.com/settings/tokens)
+
+Once you've forked the repository, follow these steps:
+
+1. Go to the actions page on the forked repository (e.g. `https://github.com/USERNAME/libDrive/actions`)
+2. Click the `Release` workflow
+3. Then find the `Run workflow` button and click it
+4. Fill in the fields, or use the default values if you only want to create a build from commits on the main libDrive repo branch
+5. Press `Run workflow`, it'll take some time, but when it finishes, you can find the build in the releases tab of your forked repositry (e.g. `https://github.com/USERNAME/libDrive/releases`)
+  
+## Building locally
+
+### Prerequisites
 
 - [Git Bash](https://git-scm.com)
 - [NodeJS](https://nodejs.org/en/download)
@@ -11,20 +29,4 @@ To make a development build of libDrive's server locally, follow these steps:
 1. Clone the libDrive repository with `git clone https://github.com/libDrive/libDrive.git`
 2. Set the root of the cloned repository as your working directory with `cd libDrive`
 3. Execute the server.sh bash script with `./scripts/server.sh`
-4. When the script is executed, the path of the build will be outputted
-
-# Building desktop app
-
-## Prerequisites
-
-- [Git Bash](https://git-scm.com)
-- [NodeJS](https://nodejs.org/en/download)
-- [Yarn](https://classic.yarnpkg.com/en/docs/install)
-
-To make a development build of libDrive's desktop app locally, follow these steps:
-
-1. Clone the libDrive repository with `git clone https://github.com/libDrive/libDrive.git`
-2. Set the root of the cloned repository as your working directory with `cd libDrive`
-3. Execute the desktop.sh bash script with `./scripts/desktop.sh`
-4. You will be prompted to input the build's OS, `win` or `linux`
-5. When the script is executed, the path of the build will be outputted
+4. When the script is executed, the path of the build will be in the local directory's `build` folder
