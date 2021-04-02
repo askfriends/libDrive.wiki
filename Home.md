@@ -40,4 +40,4 @@ This repositry (<https://github.com/libDrive/libDrive>) only serves to display t
 ## Source code:
 
 - To access the source code for the backend visit: <https://github.com/libDrive/backend>
-- To access the source code for the frontend visit: <https://github.com/libDrive/web>
+- To access the source code for the web frontend visit: <https://github.com/libDrive/web>
