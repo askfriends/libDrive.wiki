@@ -104,7 +104,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 - `client_secret`: secret token given by Google after creating a Google Developers console project credential
 - `cloudflare`: a cloudflare worker URL used to mirror streams into cloudflare's lightning fast proxy #optional
 - `refresh_token`: secret authorization code given by Google, it never expires and is used to create a new `access_token`
-- `secret_key`: any string, it is used as a password to access the admin panel on libDrive
+- `secret_key`: a string with no special characters, it is used as a password to access the admin panel on libDrive
 - `signup`: a Boolean value of `true` or `false` which disables or enables user sign up
 - `tmdb_api_key`: secret token given by TMDB after creating a TMDB API account
 - `transcoded`: enable or disable pre-transcoded Google Drive videos. With this enabled, video quality will be worse, but it will ensure ability to play almost all types of videos. Accepts boolean values `true` or `false`
