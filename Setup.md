@@ -30,12 +30,24 @@ To generate the config, go to <https://libdrive-config.netlify.app> and go throu
 
 After generating the conifg you have 2 options:
 
-1. Save the config into a file named `config.json` in the directory of the libDrive local server
+1. Save the config into a file named `config.json` in the directory of the libDrive server
 2. Create an environment variable named `LIBDRIVE_CONFIG` and set the variable as the config (make sure to use the `One Liner` setting for this option)
+
+Next, run `python -m pip install -r requirements.txt` in the server's directory
 
 Now your server is ready, to start it run `python main.py` from the directory of the libDrive server
 
-Note: This is not a production build and will only work locally. To create a production build consider using a WSGI such as [Gunicorn](https://gunicorn.org/) (if you're on Windows Gunicorn will not work) and port forwarding
+The server is now up and running, but it's running locally only on your machine, meaning the public can't access it. If you'd like to share your server publicly, follow these next steps:
+
+Linux/MacOS:
+
+- Run the following in a terminal `python -m gunicorn main:app --timeout 1024`
+- You'll also need to make sure the correct ports are being forwarded
+
+Windows:
+
+- Run the following in a terminal `python -m waitress-serve main:app`
+- You'll also need to make sure the correct ports are being forwarded
 
 # Heroku setup
 
