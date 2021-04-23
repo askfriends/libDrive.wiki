@@ -24,7 +24,8 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
         },
     ],
     "auth": true,
-    "build_interval": 120,
+    "build_interval": 360,
+    "build_type": "hybrid",
     "category_list": [
         {
             "type": "Movies",
@@ -79,6 +80,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 ```
 - `auth`: a Boolean value of `true` or `false` which disables or enables need for logging in
 - `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes)
+- `build_type`: choose between `full` and `hybrid` (defaults to hybrid), full means the metadata is built for the entire structure of your folder, hybrid means only the root folder's metadata is built. Full mode takes longer to boot, but requests for each page are made faster.
 - `category_list`: a list of Google Drive folders to be used by libDrive formatted in JSON following this format:
 ```
 [
