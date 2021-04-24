@@ -4,64 +4,64 @@
 
 `/browse`
 
-![home](https://user-images.githubusercontent.com/54410649/111897747-1a11a680-8a3b-11eb-8669-e844504e04b4.png)
+![home](https://user-images.githubusercontent.com/54410649/115954192-b4647e80-a500-11eb-8b2a-bac9828224b0.png)
 
 ### Category page
 
 `/browse/<category>`
 
-![category](https://user-images.githubusercontent.com/54410649/111897744-19791000-8a3b-11eb-9f96-20debec582ad.png)
+![category](https://user-images.githubusercontent.com/54410649/115954191-b29abb00-a500-11eb-8e46-1e4a43b0d746.png)
 
 ### Search page
 
 `/search/<query>`
 
-![search](https://user-images.githubusercontent.com/54410649/111897742-18e07980-8a3b-11eb-9dc1-600ec18b890c.png)
+![search](https://user-images.githubusercontent.com/54410649/115954206-b9c1c900-a500-11eb-97a9-2901e34768d2.png)
 
 ### Movie page
 
 `/view/<id>`
 
-![movie](https://user-images.githubusercontent.com/54410649/111897740-167e1f80-8a3b-11eb-8d24-d0fcffcd7f28.png)
+![movie](https://user-images.githubusercontent.com/54410649/115954194-b595ab80-a500-11eb-97b0-d28b6cf74e50.png)
 
 ### TV page
 
 `/view/<id>`
 
-![tv](https://user-images.githubusercontent.com/54410649/111897756-1d0c9700-8a3b-11eb-81e0-338d4afc9add.png)
+![tv](https://user-images.githubusercontent.com/54410649/115954197-b62e4200-a500-11eb-9643-ae8bb04f333d.png)
 
 ### TV season page
 
 `/view/<id>`
 
-![tv-season](https://user-images.githubusercontent.com/54410649/111897755-1d0c9700-8a3b-11eb-90c2-aeda41b42e3c.png)
+![tv season](https://user-images.githubusercontent.com/54410649/115954198-b6c6d880-a500-11eb-89cb-d5d80fb3ddc0.png)
 
 ### Settings page 
 
 `/settings`
 
-![settings](https://user-images.githubusercontent.com/54410649/111897754-1c740080-8a3b-11eb-9cb4-a697d1e7c883.png)
+![settings](https://user-images.githubusercontent.com/54410649/115954205-b9c1c900-a500-11eb-9880-91ddb4e1b97f.png)
 
 ### Login page
 
 `/login`
 
-![login](https://user-images.githubusercontent.com/54410649/111897753-1c740080-8a3b-11eb-9e2f-5d60e2c0c94a.png)
+![login](https://user-images.githubusercontent.com/54410649/115954203-b9293280-a500-11eb-93b4-a9b125af674d.png)
 
 # Themes
 
 ### Light theme
 
-![light](https://user-images.githubusercontent.com/54410649/111897749-1aaa3d00-8a3b-11eb-9f13-d56cb32cf7a1.png)
+![light](https://user-images.githubusercontent.com/54410649/115954200-b75f6f00-a500-11eb-94f7-679f16bddf33.png)
 
 ### Dark theme
 
-![dark](https://user-images.githubusercontent.com/54410649/111897750-1b42d380-8a3b-11eb-9f01-fe5a914a7d4b.png)
+![dark](https://user-images.githubusercontent.com/54410649/115954199-b75f6f00-a500-11eb-9d05-6365004de8d9.png)
 
 ### Dracula theme
 
-![dracula](https://user-images.githubusercontent.com/54410649/111897752-1bdb6a00-8a3b-11eb-9b39-f4bdb9402a01.png)
+![dracula](https://user-images.githubusercontent.com/54410649/115954201-b7f80580-a500-11eb-98cc-bf648bc82d18.png)
 
 ### Nord theme
 
-![nord](https://user-images.githubusercontent.com/54410649/111897748-1aaa3d00-8a3b-11eb-984c-5fad766faa7c.png)
+![nord](https://user-images.githubusercontent.com/54410649/115954202-b8909c00-a500-11eb-891e-aa59b70ac8c0.png)
