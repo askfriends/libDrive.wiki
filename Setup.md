@@ -18,7 +18,6 @@
   - To make one, go to <https://workers.cloudflare.com> and create an account
   - Then, on the Cloudflare dashboard <https://dash.cloudflare.com>, click the `Create a Worker` button
   - In the script box, put the code found on <https://github.com/libDrive/cloudflare/blob/main/index.js>
-  - At the top of the code, edit the `const config` and put in your own values
   - Name the worker's URL whatever you want and remember it for later
   - Click the `Save and Deploy` button
 
