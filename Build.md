@@ -12,7 +12,7 @@ You can either create a build locally, or create a build using GitHub actions.
 - A GPG private key (only required if you also want to build for a heroku repository).
   - Creating a GPG key: <https://docs.github.com/en/github/authenticating-to-github/generating-a-new-gpg-key>
   - Adding a GPG key to your GitHub account: <https://docs.github.com/en/github/authenticating-to-github/adding-a-new-gpg-key-to-your-github-account>
-  - Getting the GPG private key: `gpg --export-secret-keys GPG_ID_HERE | base64`
+  - Getting the GPG private key: `gpg --export-secret-key --armor GPG_KEY_NAME`
 
 Once you've forked the repository, follow these steps:
 
