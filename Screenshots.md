@@ -40,7 +40,7 @@
 
 `/settings`
 
-![settings](https://user-images.githubusercontent.com/54410649/115954205-b9c1c900-a500-11eb-9880-91ddb4e1b97f.png)
+![settings](https://user-images.githubusercontent.com/54410649/116696129-8be1f600-a9d2-11eb-9ddf-127f87e2a056.png)
 
 ### Login page
 
