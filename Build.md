@@ -9,7 +9,8 @@ You can either create a build locally, or create a build using GitHub actions.
 - A GitHub personal [access token](https://github.com/settings/tokens)
   - Create the personal access token: <https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token>
   - Give permissions for `repo` (and `admin:org` if the repo is in an org not in your personal account)
-- A GPG private key (only required if you also want to build for a heroku repository).
+- (Optional) a GPG private key:
+  - This is used if you want to sign commits with your name (most people do not need this)
   - Creating a GPG key: <https://docs.github.com/en/github/authenticating-to-github/generating-a-new-gpg-key>
   - Adding a GPG key to your GitHub account: <https://docs.github.com/en/github/authenticating-to-github/adding-a-new-gpg-key-to-your-github-account>
   - Getting the GPG private key: `gpg --export-secret-key --armor GPG_KEY_NAME`
@@ -20,9 +21,9 @@ Once you've forked the repository, follow these steps:
 
 1. Go to the secrets page of the repo (e.g. `https://github.com/USERNAME/libDrive/settings/secrets/actions`)
 2. Add the following from the prerequisites:
-  - `GPG_KEY`: the private key generated
   - `HEROKU_REPOSITRY`: (optional) the path of the heroku repository, not the URL (e.g. libDrive/heroku)
   - `PAT`: the GitHub personal access token
+  - `GPG_KEY`: (optional) the private key generated
 
 ### Running the workflow
 
