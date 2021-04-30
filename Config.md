@@ -4,7 +4,7 @@ Generating the config is made simple with <https://libdrive-config.netlify.app>
 
 A more in depth tutorial can be found in the [setup wiki](https://github.com/libDrive/libDrive/wiki/Setup#prerequisites)
 
-# Config example
+# Config example (NOT A GOOD SAMPLE TO USE ON YOUR CONFIG, THIS CONFIG DISPLAYS ALL VARIABLES EVEN OPTIONAL ONES)
 
 ```
 {
@@ -23,6 +23,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
             "whitelist": ["root"]
         },
     ],
+    "arcio": "4Q2EAT9P",
     "auth": true,
     "build_interval": 360,
     "build_type": "hybrid",
@@ -42,6 +43,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
     "client_id": "123456789012-gyj2sm7lwz28wthzlt8kuttlsntyajlh.apps.googleusercontent.com",
     "client_secret": "pDmb6Gsg2qPV-w5vpHxJBeKI",
     "cloudflare": "https://main.example.workers.dev",
+    "kill_switch": false,
     "refresh_token": "1//vNlw3nF8DzRyIn7lVKbF1qucZ-wtUH38iLJEcwepW7iwPOZ138fPFg8nBqnFOTc4Ho-fmXIpKxtRMIlxvFsHR2oEgkN7LdclUYThF",
     "secret_key": "example",
     "signup": false,
@@ -78,8 +80,9 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 # auth: randomly generated 50 characters [a-z][0-9]
 # whitelist: an optional field which includes a list of folder IDs that a user can access. An empty list means the user cannot access anything
 ```
+- `arcio`: **_OPTIONAL_** your [arc.io](https://arc.io) widget ID
 - `auth`: a Boolean value of `true` or `false` which disables or enables need for logging in
-- `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes)
+- `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes), `0` means never
 - `build_type`: choose between `full` and `hybrid` (defaults to hybrid), full means the metadata is built for the entire structure of your folder, hybrid means only the root folder's metadata is built. Full mode takes longer to boot, but requests for each page are made faster.
 - `category_list`: a list of Google Drive folders to be used by libDrive formatted in JSON following this format:
 ```
@@ -104,7 +107,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 ```
 - `client_id`: secret token given by Google after creating a Google Developers console project credential
 - `client_secret`: secret token given by Google after creating a Google Developers console project credential
-- `cloudflare`: a cloudflare worker URL used to mirror streams into cloudflare's lightning fast proxy #optional
+- `cloudflare`: **_OPTIONAL_** a cloudflare worker URL used to mirror streams into cloudflare's lightning fast proxy
 - `refresh_token`: secret authorization code given by Google, it never expires and is used to create a new `access_token`
 - `secret_key`: a string with no special characters, it is used as a password to access the admin panel on libDrive
 - `signup`: a Boolean value of `true` or `false` which disables or enables user sign up
