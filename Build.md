@@ -43,7 +43,11 @@ Once you've forked the repository, follow these steps:
 
 To make a development build of libDrive's server locally, follow these steps:
 
-1. Clone the libDrive repository with `git clone https://github.com/libDrive/libDrive.git`
-2. Set the root of the cloned repository as your working directory with `cd libDrive`
-3. Execute the server.sh bash script with `./scripts/server.sh`
-4. When the script is executed, the path of the build will be in the local directory's `build` folder
+1. Clone the libDrive server repository with `git clone https://github.com/libDrive/server.git`
+2. Clone the libDrive web repository with `git clone https://github.com/libDrive/web.git`
+3. Open a terminal in the cloned `web` folder
+4. Run the following:
+  - `yarn install`
+  - `yarn run build`
+5. Copy the generated `/build` folder into the root of the cloned `server` folder
+6. Done!
