@@ -16,7 +16,6 @@ Once you've forked the repository, follow these steps:
 
 1. Go to the secrets page of the repo (e.g. `https://github.com/USERNAME/libDrive/settings/secrets/actions`)
 2. Add the following from the prerequisites:
-  - `HEROKU_REPOSITRY`: (optional) the path of the heroku repository, not the URL (e.g. libDrive/heroku)
   - `PAT`: the GitHub personal access token
 
 ### Running the workflow
