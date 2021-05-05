@@ -1,6 +1,6 @@
 # Creating config
 
-Generating the config is made simple with <https://libdrive-config.netlify.app>
+Generating the config is made simple with <https://config.libdrive.tk>
 
 A more in depth tutorial can be found in the [setup wiki](https://github.com/libDrive/libDrive/wiki/Setup#prerequisites)
 
