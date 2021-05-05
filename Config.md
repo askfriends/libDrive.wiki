@@ -80,7 +80,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 # auth: randomly generated 50 characters [a-z][0-9]
 # whitelist: an optional field which includes a list of folder IDs that a user can access. An empty list means the user cannot access anything
 ```
-- `arcio`: **_OPTIONAL_** your [arc.io](https://arc.io) widget ID
+- `arcio`: **_OPTIONAL_** your [arc.io](https://arc.io) widget ID, set it to `dev` to support me!
 - `auth`: a Boolean value of `true` or `false` which disables or enables need for logging in
 - `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes), `0` means never
 - `build_type`: choose between `full` and `hybrid` (defaults to hybrid), full means the metadata is built for the entire structure of your folder, hybrid means only the root folder's metadata is built. Full mode takes longer to boot, but requests for each page are made faster.
