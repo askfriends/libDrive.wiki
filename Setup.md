@@ -9,7 +9,7 @@
   - Name the project anything you want, then click `Next`
   - Wait for the page titled `Configure your OAuth client` to show
   - From the dropdown menu, select `Web Server`> 
-  - Then under the `Authorized redirect URIs` field, put the following URL: `https://libdrive-config.netlify.app`
+  - Then under the `Authorized redirect URIs` field, put the following URL: `https://config.libdrive.tk`
   - Keep note of the `client_id` and `client_secret`
 - A [TMDB API](https://www.themoviedb.org/settings/api) key
 - [Python 3](https://www.python.org)
@@ -25,7 +25,7 @@
 
 Now that you have all the [prerequisites](#prerequisites) you need to generate a libDrive config.
 
-To generate the config, go to <https://libdrive-config.netlify.app> and go through the sections, filling in the empty fields
+To generate the config, go to <https://config.libdrive.tk> and go through the sections, filling in the empty fields
 
 After generating the conifg you have 2 options:
 
@@ -58,7 +58,7 @@ Windows:
   - Name the project anything you want, then click `Next`
   - Wait for the page titled `Configure your OAuth client` to show
   - From the dropdown menu, select `Web Server`> 
-  - Then under the `Authorized redirect URIs` field, put the following URL: `https://libdrive-config.netlify.app`
+  - Then under the `Authorized redirect URIs` field, put the following URL: `https://config.libdrive.tk`
   - Keep note of the `client_id` and `client_secret`
 - A [TMDB API](https://www.themoviedb.org/settings/api) key
 - OPTIONAL: Cloudflare worker:
@@ -74,7 +74,7 @@ Windows:
 
 Now that you have all the [prerequisites](#prerequisites) you need to generate a libDrive config.
 
-To generate the config, go to <https://libdrive-config.netlify.app> and go through the sections, filling in the empty fields
+To generate the config, go to <https://config.libdrive.tk> and go through the sections, filling in the empty fields
 
 Now that your config is ready, click the below button to deploy to Heroku, then fill in the `LIBDRIVE_CONFIG` environment variable field with the config you just generated
 
