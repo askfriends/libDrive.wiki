@@ -1,10 +1,10 @@
 # Creating config
 
-Generating the config is made simple with <https://config.libdrive.tk>
+Generating the config is made simple with the intuitive config generator found at <https://config.libdrive.tk>
 
 A more in depth tutorial can be found in the [setup wiki](https://github.com/libDrive/libDrive/wiki/Setup#prerequisites)
 
-# Config example (NOT A GOOD SAMPLE TO USE ON YOUR CONFIG, THIS CONFIG DISPLAYS ALL VARIABLES EVEN OPTIONAL ONES)
+# Example
 
 ```
 {
@@ -55,8 +55,18 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 
 # Variables glossary
 
-- `access_token`: a secret authorization code given by Google, it expires in 1 hour (libDrive automatically generates a new one)
-- `account_list`: a list of accounts formatted in JSON following this format:
+## `access_token`
+
+A secret authorization code given by Google, it expires in 1 hour (libDrive automatically generates a new one after expiry)
+
+```
+access_token": "SECRET_ACCESS_TOKEN"
+```
+
+## `account_list`
+
+A list of accounts formatted in JSON containing a username, password, authentication code, picture (optional) and whitelist list (optional)
+
 ```
 [
     {
@@ -70,7 +80,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
         "password": "PASSWORD_2",
         "pic": "PIC_URL_2",
         "auth": "AUTH_CODE_2",
-        "whitelist": ["root"]
+        "whitelist": ["CATEGORY_FOLDER_ID"]
     }
 ]
 
@@ -80,13 +90,45 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 # auth: randomly generated 50 characters [a-z][0-9]
 # whitelist: an optional field which includes a list of folder IDs that a user can access. An empty list means the user cannot access anything
 ```
-- `arcio`: **_OPTIONAL_** your [arc.io](https://arc.io) widget ID, set it to `dev` to support me!
-- `auth`: a Boolean value of `true` or `false` which disables or enables need for logging in
-- `build_interval`: the minimum time between automatic rebuilding of metadata (in minutes), `0` means never
-- `build_type`: choose between `full` and `hybrid` (defaults to hybrid), full means the metadata is built for the entire structure of your folder, hybrid means only the root folder's metadata is built. Full mode takes longer to boot, but requests for each page are made faster.
-- `category_list`: a list of Google Drive folders to be used by libDrive formatted in JSON following this format:
+
+## `arcio` (optional)
+
+An [arc.io](https://arc.io) widget ID, it embeds your arc.io widget to the app. Use `dev` as the value to use my arc.io code and support me!
+
 ```
-[
+"arcio": "dev"
+```
+
+## `auth`
+
+A Boolean value of `true` or `false` which enables or disables the need for logging in
+
+```
+"auth": true
+```
+
+## `build_interval`
+
+The minimum time between automatic rebuilding of metadata (in minutes), `0` means never
+
+```
+"build_interval`: 360
+```
+
+## `build_type`
+
+Choose between `full` and `hybrid` (defaults to hybrid), full means the metadata is built for the entire structure of your folder, hybrid means only the root folder's metadata is built. Full mode takes longer to boot, but requests for each page are made faster.
+
+```
+"build_type": "hybrid"
+```
+
+## `category_list`
+
+A list of Google Drive folders to be used by libDrive formatted in JSON
+
+```
+"category_list": [
     {
         "type":"Movies",
         "name":"NAME_1",
@@ -105,11 +147,67 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 # id: the target Google Drive folder ID (you can also use the team drive ID, or 'root')
 # whitelist: an optional field which includes a list of user auth IDs, the users in the list are the only people able to access the category. An empty list means no one can access the category
 ```
-- `client_id`: secret token given by Google after creating a Google Developers console project credential
-- `client_secret`: secret token given by Google after creating a Google Developers console project credential
-- `cloudflare`: **_OPTIONAL_** a cloudflare worker URL used to mirror streams into cloudflare's lightning fast proxy
-- `refresh_token`: secret authorization code given by Google, it never expires and is used to create a new `access_token`
-- `secret_key`: a string with no special characters, it is used as a password to access the admin panel on libDrive
-- `signup`: a Boolean value of `true` or `false` which disables or enables user sign up
-- `tmdb_api_key`: secret token given by TMDB after creating a TMDB API account
-- `transcoded`: enable or disable pre-transcoded Google Drive videos. With this enabled, video quality will be worse, but it will ensure ability to play almost all types of videos. Accepts boolean values `true` or `false`
+
+## `client_id`
+
+A secret token given by Google after creating a Google Developers console project credential
+
+```
+"client_id": "SECRET_TOKEN"
+```
+
+## `client_secret`
+
+A secret token given by Google after creating a Google Developers console project credential
+
+```
+"client_secret": "SECRET_TOKEN"
+```
+
+## `cloudflare` (optional)
+
+A cloudflare worker URL used to mirror streams into cloudflare's lightning fast proxy
+
+```
+"cloudflare": "https://DOMAIN.com"
+```
+
+## `refresh_token`
+
+A secret authorization code given by Google, it never expires and is used to create a new `access_token`
+
+```
+"refresh_token": "SECRET_TOKEN"
+```
+
+## `secret_key`
+
+A string with no special characters, it is used as a password to access the admin panel on libDrive
+
+```
+"secret_key": "SECRET_KEY"
+```
+
+## `signup`
+
+A Boolean value of `true` or `false` which disables or enables user sign up
+
+```
+"signup": false
+```
+
+## `tmdb_api_key`
+
+A secret token given by TMDB after creating a TMDB API account
+
+```
+"tmdb_api_key": "SECRET_KEY"
+```
+
+## `transcoded`
+
+Enable or disable pre-transcoded Google Drive videos. With this enabled, video quality will be worse, but it will ensure ability to play almost all types of videos. Accepts Boolean values `true` or `false`
+
+```
+"transcoded": false
+```
