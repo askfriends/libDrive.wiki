@@ -60,7 +60,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 A secret authorization code given by Google, it expires in 1 hour (libDrive automatically generates a new one after expiry)
 
 ```
-access_token": "SECRET_ACCESS_TOKEN"
+access_token": ""
 ```
 
 ## `account_list`
@@ -70,17 +70,17 @@ A list of accounts formatted in JSON containing a username, password, authentica
 ```
 [
     {
-        "username": "USERNAME_1",
-        "password": "PASSWORD_1",
-        "pic": "PIC_URL_1",
-        "auth": "AUTH_CODE_1"
+        "username": "",
+        "password": "",
+        "pic": "",
+        "auth": ""
     },
     {
-        "username": "USERNAME_2",
-        "password": "PASSWORD_2",
-        "pic": "PIC_URL_2",
-        "auth": "AUTH_CODE_2",
-        "whitelist": ["CATEGORY_FOLDER_ID"]
+        "username": "",
+        "password": "",
+        "pic": "",
+        "auth": "",
+        "whitelist": []
     }
 ]
 
@@ -96,7 +96,7 @@ A list of accounts formatted in JSON containing a username, password, authentica
 An [arc.io](https://arc.io) widget ID, it embeds your arc.io widget to the app. Use `dev` as the value to use my arc.io code and support me!
 
 ```
-"arcio": "dev"
+"arcio": ""
 ```
 
 ## `auth`
@@ -130,15 +130,15 @@ A list of Google Drive folders to be used by libDrive formatted in JSON
 ```
 "category_list": [
     {
-        "type":"Movies",
-        "name":"NAME_1",
-        "id":"FOLDER_ID_1"
+        "type": "Movies",
+        "name": "",
+        "id": ""
     },
     {
-        "type":"TV Shows",
-        "name":"NAME_2",
-        "id":"FOLDER_ID_2",
-        "whitelist": ["USER_1_AUTH_CODE", "USER_2_AUTH_CODE"]
+        "type": "TV Shows",
+        "name": "",
+        "id": "",
+        "whitelist": []
     }
 ]
 
@@ -153,7 +153,7 @@ A list of Google Drive folders to be used by libDrive formatted in JSON
 A secret token given by Google after creating a Google Developers console project credential
 
 ```
-"client_id": "SECRET_TOKEN"
+"client_id": ""
 ```
 
 ## `client_secret`
@@ -161,7 +161,7 @@ A secret token given by Google after creating a Google Developers console projec
 A secret token given by Google after creating a Google Developers console project credential
 
 ```
-"client_secret": "SECRET_TOKEN"
+"client_secret": ""
 ```
 
 ## `cloudflare` (optional)
@@ -169,7 +169,7 @@ A secret token given by Google after creating a Google Developers console projec
 A cloudflare worker URL used to mirror streams into cloudflare's lightning fast proxy
 
 ```
-"cloudflare": "https://DOMAIN.com"
+"cloudflare": ""
 ```
 
 ## `refresh_token`
@@ -177,7 +177,7 @@ A cloudflare worker URL used to mirror streams into cloudflare's lightning fast 
 A secret authorization code given by Google, it never expires and is used to create a new `access_token`
 
 ```
-"refresh_token": "SECRET_TOKEN"
+"refresh_token": ""
 ```
 
 ## `secret_key`
@@ -185,7 +185,7 @@ A secret authorization code given by Google, it never expires and is used to cre
 A string with no special characters, it is used as a password to access the admin panel on libDrive
 
 ```
-"secret_key": "SECRET_KEY"
+"secret_key": ""
 ```
 
 ## `signup`
@@ -201,7 +201,7 @@ A Boolean value of `true` or `false` which disables or enables user sign up
 A secret token given by TMDB after creating a TMDB API account
 
 ```
-"tmdb_api_key": "SECRET_KEY"
+"tmdb_api_key": ""
 ```
 
 ## `transcoded`
