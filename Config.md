@@ -112,7 +112,7 @@ A Boolean value of `true` or `false` which enables or disables the need for logg
 The minimum time between automatic rebuilding of metadata (in minutes), `0` means never
 
 ```
-"build_interval`: 360
+"build_interval": 360
 ```
 
 ## `build_type`
