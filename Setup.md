@@ -1,3 +1,7 @@
+- [Local Setup](#local-setup)
+- [Heroku Setup](#heroku-setup)
+- [Railway Setup](#railway-setup)
+
 # Local setup
 
 ## Prerequisites
