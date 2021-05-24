@@ -14,14 +14,14 @@
 </p>
 
 <p align="center">
-  <a href="https://eliasbenb.github.io">
-    <img src="https://i.ibb.co/rmDXnnk/Magnet-Magnet-prod.png" width="180" />
+  <a href="https://heroku.com/deploy?template=https://github.com/libDrive/heroku">
+    <img src="https://www.herokucdn.com/deploy/button.svg" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://heroku.com/deploy?template=https://github.com/libDrive/heroku">
-    <img src="https://www.herokucdn.com/deploy/button.svg" />
+  <a href="https://eliasbenb.cf">
+    <img src="https://i.ibb.co/rmDXnnk/Magnet-Magnet-prod.png" width="180" />
   </a>
 </p>
 
@@ -41,6 +41,7 @@ This repository (<https://github.com/libDrive/libDrive>) only acts as a hub for 
 
 ## Source code
 
+- [libDrive/libDrive](https://github.com/libDrive/libDrive)
 - [libDrive/server](https://github.com/libDrive/server)
 - [libDrive/web](https://github.com/libDrive/web)
 - [libDrive/cloudflare](https://github.com/libDrive/cloudflare)
