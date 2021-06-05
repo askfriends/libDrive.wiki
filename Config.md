@@ -37,7 +37,8 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
             "type": "TV Shows",
             "name": "TV Series",
             "id": "root",
-            "whitelist": ["q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx"]
+            "whitelist": ["q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx"],
+            "language": "en"
         },
     ],
     "client_id": "123456789012-gyj2sm7lwz28wthzlt8kuttlsntyajlh.apps.googleusercontent.com",
@@ -138,7 +139,8 @@ A list of Google Drive folders to be used by libDrive formatted in JSON
         "type": "TV Shows",
         "name": "",
         "id": "",
-        "whitelist": []
+        "whitelist": [],
+        "language": "en"
     }
 ]
 
@@ -146,6 +148,7 @@ A list of Google Drive folders to be used by libDrive formatted in JSON
 # name: any string
 # id: the target Google Drive folder ID (you can also use the team drive ID, or 'root')
 # whitelist: an optional field which includes a list of user auth IDs, the users in the list are the only people able to access the category. An empty list means no one can access the category
+# language: an optional field which sets the TMDB language (doesn't work 100% of the time, mainly works on popular releases, or releases made in the same language)
 ```
 
 ## `client_id`
@@ -191,6 +194,19 @@ A string with no special characters, it is used as a password to access the admi
 ## `signup`
 
 A Boolean value of `true` or `false` which disables or enables user sign up
+
+```
+"signup": false
+```
+
+## `subtitles`
+
+A Boolean value of `true` or `false` which disables or enables subtitle scanning in Google Drive folders (this does not extract subtitles from the video container).
+
+For the subtitle to be identified, the following criteria must be met:
+
+- The subtitle is in the same folder as the video files
+- The subtitle has the same file name as the video file
 
 ```
 "signup": false
