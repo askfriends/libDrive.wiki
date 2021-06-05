@@ -148,7 +148,7 @@ A list of Google Drive folders to be used by libDrive formatted in JSON
 # name: any string
 # id: the target Google Drive folder ID (you can also use the team drive ID, or 'root')
 # whitelist: an optional field which includes a list of user auth IDs, the users in the list are the only people able to access the category. An empty list means no one can access the category
-# language: an optional field which sets the TMDB language (doesn't work 100% of the time, mainly works on popular releases, or releases made in the same language)
+# language: an optional field which sets the TMDB language (doesn't work 100% of the time, mainly works on popular releases, or releases made in the same language). The language codes are ISO 639-1 codes. You can find a list of all the codes [here](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
 ```
 
 ## `client_id`
