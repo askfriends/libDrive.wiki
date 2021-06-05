@@ -209,7 +209,7 @@ For the subtitle to be identified, the following criteria must be met:
 - The subtitle has the same file name as the video file
 
 ```
-"signup": false
+"subtitles": false
 ```
 
 ## `tmdb_api_key`
