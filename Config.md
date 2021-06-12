@@ -191,6 +191,41 @@ A string with no special characters, it is used as a password to access the admi
 "secret_key": ""
 ```
 
+## `service_accounts`
+
+A list of service accounts' JSON files.
+
+Use the [config generator](https://config.libdrive.tk) to automate creating the `service_account` config, just upload a zip file containing all the service account JSON files.
+
+```
+"service_accounts":[
+    {
+        "auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs",
+        "auth_uri":"https://accounts.google.com/o/oauth2/auth",
+        "client_email":"xxxxxxxxxxxxxxxxx@xxxxxxxxx.iam.gserviceaccount.com",
+        "client_id":"xxxxxxxxxxxxxxxxxxxx",
+        "client_x509_cert_url":"https://www.googleapis.com/robot/v1/metadata/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.iam.gserviceaccount.com",
+        "private_key":"-----BEGIN PRIVATE KEY-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n-----END PRIVATE KEY-----\n",
+        "private_key_id":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "project_id":"xxxxxxxxxxxxxxx",
+        "token_uri":"https://oauth2.googleapis.com/token",
+        "type":"service_account"
+    },
+    {
+        "auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs",
+        "auth_uri":"https://accounts.google.com/o/oauth2/auth",
+        "client_email":"xxxxxxxxxxxxxxxxx@xxxxxxxxx.iam.gserviceaccount.com",
+        "client_id":"xxxxxxxxxxxxxxxxxxxx",
+        "client_x509_cert_url":"https://www.googleapis.com/robot/v1/metadata/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.iam.gserviceaccount.com",
+        "private_key":"-----BEGIN PRIVATE KEY-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n-----END PRIVATE KEY-----\n",
+        "private_key_id":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "project_id":"xxxxxxxxxxxxxxx",
+        "token_uri":"https://oauth2.googleapis.com/token",
+        "type":"service_account"
+    }
+]
+```
+
 ## `signup`
 
 A Boolean value of `true` or `false` which disables or enables user sign up
