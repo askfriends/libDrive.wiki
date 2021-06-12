@@ -218,7 +218,7 @@ A string with no special characters, it is used as a password to access the admi
 "secret_key": ""
 ```
 
-## `service_accounts`
+## `service_accounts` (optional)
 
 A list of service accounts' JSON files.
 
