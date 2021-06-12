@@ -47,7 +47,34 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
     "kill_switch": false,
     "refresh_token": "1//vNlw3nF8DzRyIn7lVKbF1qucZ-wtUH38iLJEcwepW7iwPOZ138fPFg8nBqnFOTc4Ho-fmXIpKxtRMIlxvFsHR2oEgkN7LdclUYThF",
     "secret_key": "example",
+    "service_accounts":[
+        {
+            "auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs",
+            "auth_uri":"https://accounts.google.com/o/oauth2/auth",
+            "client_email":"xxxxxxxxxxxxxxxxx@xxxxxxxxx.iam.gserviceaccount.com",
+            "client_id":"xxxxxxxxxxxxxxxxxxxx",
+            "client_x509_cert_url":"https://www.googleapis.com/robot/v1/metadata/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.iam.gserviceaccount.com",
+            "private_key":"-----BEGIN PRIVATE KEY-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n-----END PRIVATE KEY-----\n",
+            "private_key_id":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "project_id":"xxxxxxxxxxxxxxx",
+            "token_uri":"https://oauth2.googleapis.com/token",
+            "type":"service_account"
+        },
+        {
+            "auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs",
+            "auth_uri":"https://accounts.google.com/o/oauth2/auth",
+            "client_email":"xxxxxxxxxxxxxxxxx@xxxxxxxxx.iam.gserviceaccount.com",
+            "client_id":"xxxxxxxxxxxxxxxxxxxx",
+            "client_x509_cert_url":"https://www.googleapis.com/robot/v1/metadata/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.iam.gserviceaccount.com",
+            "private_key":"-----BEGIN PRIVATE KEY-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n-----END PRIVATE KEY-----\n",
+            "private_key_id":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "project_id":"xxxxxxxxxxxxxxx",
+            "token_uri":"https://oauth2.googleapis.com/token",
+            "type":"service_account"
+        }
+    ]
     "signup": false,
+    "subtitles": false,
     "tmdb_api_key": "mifx9yzruupc4749ib6muady24dj0621",
     "token_expiry": "2021-01-01 00:00:00.000000",
     "transcoded": false
