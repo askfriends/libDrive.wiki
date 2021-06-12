@@ -1,8 +1,8 @@
 You can either create a build locally, or create a build using GitHub actions.
 
-## Building with GitHub actions
+# Building with GitHub actions
 
-### Prerequisites
+## Prerequisites
 
 - A GitHub account
 - A forked [libDrive/libDrive](https://github.com/libDrive/libDrive/fork) repository
@@ -12,13 +12,13 @@ You can either create a build locally, or create a build using GitHub actions.
 
 Once you've forked the repository, follow these steps:
 
-### Setting up the workflow
+## Setting up the workflow
 
 1. Go to the secrets page of the repo (e.g. `https://github.com/USERNAME/libDrive/settings/secrets/actions`)
 2. Add the following from the prerequisites:
   - `PAT`: the GitHub personal access token
 
-### Running the workflow
+## Running the workflow
 
 1. Go to the actions page on the forked repository (e.g. `https://github.com/USERNAME/libDrive/actions`)
 2. Click the `Release` workflow
@@ -26,9 +26,9 @@ Once you've forked the repository, follow these steps:
 4. Fill in the fields, or use the default values if you only want to create a build from commits on the main libDrive repo branch
 5. Press `Run workflow`, it'll take some time, but when it finishes, you can find the build in the releases tab of your forked repositry (e.g. `https://github.com/USERNAME/libDrive/releases`)
   
-## Building locally
+# Building locally
 
-### Prerequisites
+## Prerequisites
 
 - [Git Bash](https://git-scm.com)
 - [NodeJS](https://nodejs.org/en/download)
