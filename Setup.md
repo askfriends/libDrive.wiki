@@ -80,7 +80,7 @@ To generate the config, go to <https://config.libdrive.tk> and go through the se
 
 Now that your config is ready, click the below button to deploy to Heroku, then fill in the `LIBDRIVE_CONFIG` environment variable field with the config you just generated
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/libDrive/heroku)
+[![Deploy](https://img.shields.io/badge/Deploy%20To%20Heroku-blueviolet?style=for-the-badge&logo=heroku)](https://heroku.com/deploy?template=https://github.com/libDrive/heroku)
 
 Click deploy, now you're done!
 
