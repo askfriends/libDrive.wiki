@@ -224,6 +224,8 @@ A list of service accounts' JSON files.
 
 Use the [config generator](https://config.libdrive.tk) to automate creating the `service_account` config, just upload a zip file containing all the service account JSON files.
 
+To create the service accounts' zip file, follow one of the guides you can find online such as [this guide](https://telegra.ph/How-to-create-and-use-service-accounts-sa-03-31) (credits to [MsGsuite](https://github.com/MsGsuite)).
+
 ```
 "service_accounts":[
     {
