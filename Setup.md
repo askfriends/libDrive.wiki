@@ -1,5 +1,6 @@
-- [Local Setup](#local-setup)
-- [Heroku Setup](#heroku-setup)
+- [Local setup](#local-setup)
+- [Heroku setup](#heroku-setup)
+- [Video guide](#video-guide)
 
 # Local setup
 
@@ -88,3 +89,11 @@ Click deploy, now you're done!
 ## Optional steps
 
 Another caveat of Heroku hosting is that the app is volatile, meaning every time the app restarts (which is every 24 hours) all the new data made is reset. This means any metadata gathered is deleted and any updates made to the config is removed. To combat this I have added an option to store the config and metadata in a Google Drive folder. To enable this feature create a Heroku 'config var' named `LIBDRIVE_CLOUD` and set the value to any empty folder's ID. Make sure not to modify any of the files made in it.
+
+# Video guide
+
+Click the image below!
+
+Credits to: [MsGsuite](https://t.me/MsGsuite) for making the video!
+
+[![video-guide](https://img.youtube.com/vi/y9mi4tSrlUg/maxresdefault.jpg)](https://www.youtube.com/watch?v=y9mi4tSrlUg "libDrive - Setup Guide")
