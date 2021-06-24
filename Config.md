@@ -8,45 +8,51 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
 
 ```
 {
-    "access_token": "ya29.8m7D5u06BYsztiPNGlj-m3hsVdjNLUMdA42qplhmABgdrMGB3tb1cviLSJ_iwQQ64Fn2DuIh5S7LCShHJuNpHvzhtR6Z8Bxy2YV-LsnQPavesoQ98Qk0ixAT3eZNHIgku4AuReikwHsMxRxXiP9qWJBAo2QRZfx4",
-    "account_list": [
+    "access_token":"ya29.8m7D5u06BYsztiPNGlj-m3hsVdjNLUMdA42qplhmABgdrMGB3tb1cviLSJ_iwQQ64Fn2DuIh5S7LCShHJuNpHvzhtR6Z8Bxy2YV-LsnQPavesoQ98Qk0ixAT3eZNHIgku4AuReikwHsMxRxXiP9qWJBAo2QRZfx4",
+    "account_list":[
         {
-            "username": "USER_1",
-            "password": "PASS_1",
-            "pic": "https://i.ibb.co/3WNmpb0/Logo.png",
-            "auth": "z1w5o1na3v843um9ktr2km9et0shx1ebgh4dmfgorth6ivao71"
-        },        {
-            "username": "USER_2",
-            "password": "PASS_2",
-            "pic": "https://i.ibb.co/3WNmpb0/Logo.png",
-            "auth": "q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx",
-            "whitelist": ["root"]
+            "username":"USER_1",
+            "password":"PASS_1",
+            "pic":"https://i.ibb.co/3WNmpb0/Logo.png",
+            "auth":"z1w5o1na3v843um9ktr2km9et0shx1ebgh4dmfgorth6ivao71"
         },
+        {
+            "username":"USER_2",
+            "password":"PASS_2",
+            "pic":"https://i.ibb.co/3WNmpb0/Logo.png",
+            "auth":"q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx",
+            "whitelist":[
+                "root"
+            ]
+        }
     ],
-    "arcio": "4Q2EAT9P",
-    "auth": true,
-    "build_interval": 360,
-    "build_type": "hybrid",
-    "category_list": [
+    "arcio":"4Q2EAT9P",
+    "auth":true,
+    "build_interval":360,
+    "build_type":"hybrid",
+    "category_list":[
         {
-            "type": "Movies",
-            "name": "Films",
-            "id": "RmbpYBrl2GV3pXB8o_ZmxiTCk6jH8uMXci"
+            "type":"Movies",
+            "name":"Films",
+            "id":"RmbpYBrl2GV3pXB8o_ZmxiTCk6jH8uMXci"
         },
         {
-            "type": "TV Shows",
-            "name": "TV Series",
-            "id": "root",
-            "whitelist": ["q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx"],
-            "language": "en"
-        },
+            "type":"TV Shows",
+            "name":"TV Series",
+            "id":"root",
+            "whitelist":[
+                "q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx"
+            ],
+            "language":"en",
+            "anilist":false
+        }
     ],
-    "client_id": "123456789012-gyj2sm7lwz28wthzlt8kuttlsntyajlh.apps.googleusercontent.com",
-    "client_secret": "pDmb6Gsg2qPV-w5vpHxJBeKI",
-    "cloudflare": "https://main.example.workers.dev",
-    "kill_switch": false,
-    "refresh_token": "1//vNlw3nF8DzRyIn7lVKbF1qucZ-wtUH38iLJEcwepW7iwPOZ138fPFg8nBqnFOTc4Ho-fmXIpKxtRMIlxvFsHR2oEgkN7LdclUYThF",
-    "secret_key": "example",
+    "client_id":"123456789012-gyj2sm7lwz28wthzlt8kuttlsntyajlh.apps.googleusercontent.com",
+    "client_secret":"pDmb6Gsg2qPV-w5vpHxJBeKI",
+    "cloudflare":"https://main.example.workers.dev",
+    "kill_switch":false,
+    "refresh_token":"1//vNlw3nF8DzRyIn7lVKbF1qucZ-wtUH38iLJEcwepW7iwPOZ138fPFg8nBqnFOTc4Ho-fmXIpKxtRMIlxvFsHR2oEgkN7LdclUYThF",
+    "secret_key":"example",
     "service_accounts":[
         {
             "auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs",
@@ -72,12 +78,18 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
             "token_uri":"https://oauth2.googleapis.com/token",
             "type":"service_account"
         }
-    ]
-    "signup": false,
-    "subtitles": false,
-    "tmdb_api_key": "mifx9yzruupc4749ib6muady24dj0621",
-    "token_expiry": "2021-01-01 00:00:00.000000",
-    "transcoded": false
+    ],
+    "signup":false,
+    "subtitles":false,
+    "tmdb_api_key":"mifx9yzruupc4749ib6muady24dj0621",
+    "token_expiry":"2021-01-01 00:00:00.000000",
+    "transcoded":false,
+    "ui_config":{
+        "title":"libDrive",
+        "icon":"https://avatars.githubusercontent.com/u/75073550?v=4",
+        "range":"16"
+    }
+}
 }
 ```
 
@@ -167,7 +179,8 @@ A list of Google Drive folders to be used by libDrive formatted in JSON
         "name": "",
         "id": "",
         "whitelist": [],
-        "language": "en"
+        "language": "en",
+        "anilist": false
     }
 ]
 
@@ -176,6 +189,7 @@ A list of Google Drive folders to be used by libDrive formatted in JSON
 # id: the target Google Drive folder ID (you can also use the team drive ID, or 'root')
 # whitelist: an optional field which includes a list of user auth IDs, the users in the list are the only people able to access the category. An empty list means no one can access the category
 # language: an optional field which sets the TMDB language (doesn't work 100% of the time, mainly works on popular releases, or releases made in the same language). The language codes are ISO 639-1 codes. You can find a list of all the codes [here](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
+# anilist: an optional field, either `true` or `false`, it enables/disables the use of anilist instead of TMDB (only use for Anime folders)
 ```
 
 ## `client_id`
@@ -290,4 +304,20 @@ Enable or disable pre-transcoded Google Drive videos. With this enabled, video q
 
 ```
 "transcoded": false
+```
+
+## `ui_config`
+
+A config that affects the frontend of libDrive.
+
+```
+"ui_config":{
+    "title":"libDrive",
+    "icon":"https://avatars.githubusercontent.com/u/75073550?v=4",
+    "range":"16"
+}
+
+# title: the name displayed on the website
+# icon: any image URL that will be used as the website's favicon
+# range: the number of posters displayed on the home and search pages
 ```
